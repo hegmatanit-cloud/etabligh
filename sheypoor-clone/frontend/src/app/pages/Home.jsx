@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { adsAPI } from '../lib/api';
-import AdCard from '../components/AdCard';
-import Header from '../components/Header';
+import { adsAPI } from '../../lib/api';
+import AdCard from '../../components/AdCard';
+import Header from '../../components/Header';
 
 export default function Home() {
   const [ads, setAds] = useState([]);

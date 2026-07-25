@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { authAPI } from '../lib/api';
+import { authAPI } from './api';
 
 const useAuthStore = create((set, get) => ({
   user: null,

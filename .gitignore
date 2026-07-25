@@ -2,17 +2,21 @@
 # Dependencies
 node_modules/
 
-# Environment variables
+# Environment
 .env
 .env.local
 .env.*
 
-# Build outputs
-dist/
-build/
-target/
+# Editors
+.vscode/
+.idea/
 
-# Python related
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -21,7 +25,6 @@ __pycache__/
 env/
 venv/
 .venv/
-.venv.bak/
 pip-log.txt
 pip-delete-this-directory.txt
 .tox/
@@ -32,30 +35,22 @@ nosetests.xml
 coverage.xml
 *.cover
 *.log
-*.tmp
-*.swp
-*.swo
+.git/modules/
 .DS_Store
 Thumbs.db
 
-# IDE specific
-.vscode/
-.idea/
-*.swp
-*.swo
+# Build results
+build/
+dist/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
 
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temporary files
-*.tmp
-*.temp
-*~
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
 
 # OS generated files
 .DS_Store
