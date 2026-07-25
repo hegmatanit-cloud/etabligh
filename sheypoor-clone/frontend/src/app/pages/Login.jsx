@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import useAuthStore from '../lib/authStore';
+import useAuthStore from '../../lib/authStore';
 
 export default function Login() {
   const [step, setStep] = useState(1); // 1: phone, 2: OTP
